@@ -1,0 +1,48 @@
+name: vault_pos
+description: "School Vault POS"
+publish_to: 'none'
+
+# The part before the + is what vendors see and what the update check compares.
+# The part after the + must go up by one for every build you hand out.
+version: 2.5.0+30
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Same versions as the parent app, so both apps stay in step.
+  firebase_core: ^4.8.0
+  firebase_database: ^12.4.0
+  # The till signs in to the database with a pass from the server (see TillAuth).
+  firebase_auth: ^6.5.0
+  http: ^1.1.2
+  shared_preferences: ^2.2.3
+  package_info_plus: ^8.0.2
+  url_launcher: ^6.3.0
+  intl: ^0.20.2
+  uuid: ^4.2.1
+  path_provider: ^2.1.4
+  # Only used by the PC preview, to open the student screen in its own window.
+  web: ^1.1.0
+  geolocator: ^14.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    # Roboto: the font the previous app used (Android's own).
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700

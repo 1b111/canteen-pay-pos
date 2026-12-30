@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The POS's own colours, unchanged from the previous app. -->
+    <color name="bg_dark">#0F1117</color>
+    <color name="surface_dark">#1A1D26</color>
+</resources>
